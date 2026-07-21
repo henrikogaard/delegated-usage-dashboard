@@ -1,0 +1,14 @@
+.next/
+dist/
+node_modules/
+coverage/
+.DS_Store
+*.log
+.next/
+node_modules/
+out/
+*.tsbuildinfo
+.DS_Store
+.openai/
+src/data/*.private.json
+exports/

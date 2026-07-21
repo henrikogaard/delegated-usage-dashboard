@@ -1,0 +1,34 @@
+{
+  "schema_version": 2,
+  "privacy": "public",
+  "data_kind": "synthetic",
+  "generated_month": "2026-07",
+  "summary": {
+    "insufficient_data": false,
+    "attempts_band": "25-49",
+    "capture_coverage_band": "75-99%",
+    "delegated_tokens_band": "1M-9M"
+  },
+  "providers": [
+    {
+      "provider": "opencode",
+      "attempts_band": "10-24",
+      "capture_coverage_band": "75-99%",
+      "delegated_tokens_band": "1M-9M"
+    },
+    {
+      "provider": "cursor",
+      "attempts_band": "10-24",
+      "capture_coverage_band": "50-74%",
+      "delegated_tokens_band": "100K-999K"
+    }
+  ],
+  "months": [
+    {
+      "month": "2026-07",
+      "attempts_band": "25-49",
+      "capture_coverage_band": "75-99%",
+      "delegated_tokens_band": "1M-9M"
+    }
+  ]
+}
