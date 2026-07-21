@@ -1,6 +1,7 @@
 import {describe, expect, it} from "vitest";
 
 import {parseSnapshot, type PublicDashboardSnapshot} from "@/lib/dashboard";
+import committedSnapshot from "@/data/usage.json";
 
 const snapshot: PublicDashboardSnapshot = {
   schema_version: 2,
@@ -32,6 +33,10 @@ const snapshot: PublicDashboardSnapshot = {
 };
 
 describe("public dashboard data", () => {
+  it("commits synthetic demo data rather than real aggregate telemetry", () => {
+    expect(parseSnapshot(committedSnapshot).data_kind).toBe("synthetic");
+  });
+
   it("accepts the public aggregate schema", () => {
     expect(parseSnapshot(snapshot)).toEqual(snapshot);
   });

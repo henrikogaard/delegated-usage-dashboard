@@ -23,6 +23,8 @@ credentials. Samples below the privacy threshold are suppressed.
 
 ```bash
 npm ci
+gitleaks git . --staged --redact --no-banner
+gitleaks git . --redact --no-banner
 npm test
 npm run typecheck
 npm run build
@@ -45,9 +47,9 @@ are incompatible with this public UI, and must never be committed here.
 ## Publishing
 
 Publish from a fresh Git repository so private dashboard history and hosting
-metadata are never imported. Before pushing, run the checks above plus a full
-secret scan such as Gitleaks. Keep deployment-specific files outside the repo
-or in ignored local configuration.
+metadata are never imported. GitHub secret scanning, push protection, and a
+pinned full-history Gitleaks CI check protect the public repository. Keep
+deployment-specific files outside the repo or in ignored local configuration.
 
 ## Architecture
 
